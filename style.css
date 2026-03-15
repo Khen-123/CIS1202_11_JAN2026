@@ -74,16 +74,12 @@ header {
   font-weight: 600;
 }
 
-/* NAVIGATION
-   Uses Flexbox to distribute links evenly across the navbar.
-*/
-
 nav ul {
   display: flex;
-  justify-content: space-evenly;
+  justify-content: flex-end;
   align-items: center;
-  gap: 1rem;
-  list-style: none;
+  gap: 20px;
+  list-style-type: none;
   padding: 0.5rem 0;
   margin: 0;
 }
