@@ -1,0 +1,183 @@
+:root {
+  --color-bg: #ffffff;
+  --color-text: #111827;
+  --color-muted: #4b5563;
+  --color-border: #e5e7eb;
+  --color-primary: #1d4ed8;
+  --color-primary-hover: #1e40af;
+  --color-focus: #0ea5e9;
+  --layout-max-width: 980px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  line-height: 1.65;
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+a {
+  color: var(--color-primary);
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  color: var(--color-primary-hover);
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: absolute;
+  left: 0.75rem;
+  top: 0.75rem;
+  padding: 0.5rem 0.75rem;
+  background: #111827;
+  color: #ffffff;
+  border-radius: 0.5rem;
+  transform: translateY(-200%);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+.container {
+  max-width: var(--layout-max-width);
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+header {
+  background: var(--color-bg);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.75rem 0;
+}
+
+.site-label {
+  margin: 0;
+  font-weight: 600;
+}
+
+/* NAVIGATION
+   Uses Flexbox to distribute links evenly across the navbar.
+*/
+
+nav ul {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  gap: 1rem;
+  list-style: none;
+  padding: 0.5rem 0;
+  margin: 0;
+}
+
+nav li {
+  flex: 1 1 0;
+  text-align: center;
+}
+
+nav a {
+  display: inline-block;
+  width: 100%;
+  padding: 0.4rem 0.6rem;
+  border-radius: 999px;
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+nav a:hover {
+  background: var(--color-border);
+}
+
+main {
+  padding: 2rem 0 3rem;
+}
+
+section {
+  padding: 1.5rem 0;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(2rem, 4vw, 3rem);
+  letter-spacing: -0.02em;
+}
+
+.tagline {
+  margin: 0.5rem 0 0;
+  color: var(--color-muted);
+  max-width: 70ch;
+}
+
+h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.4rem;
+}
+
+p {
+  margin: 0.5rem 0 0;
+}
+
+.profile-image {
+  display: block;
+  max-width: 180px;
+  width: 100%;
+  border-radius: 50%;
+}
+
+.projects-group {
+  margin: 0.75rem 0 0;
+}
+
+.project {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.project:last-of-type {
+  border-bottom: none;
+}
+
+.project h3 {
+  margin: 0.25rem 0 0;
+  font-size: 1.1rem;
+}
+
+.project p {
+  margin-top: 0.25rem;
+}
+
+footer {
+  border-top: 1px solid var(--color-border);
+  padding: 1.5rem 0;
+}
+
+/* Simple responsiveness: stack header content on smaller screens */
+@media (max-width: 640px) {
+  .header-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  nav li {
+    text-align: left;
+  }
+}
+
