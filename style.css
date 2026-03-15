@@ -140,6 +140,36 @@ p {
   object-fit: cover;
 }
 
+.skills-tabs {
+  margin-top: 1rem;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.tab-button {
+  padding: 0.4rem 0.8rem;
+  border-radius: 999px;
+  border: 1px solid var(--color-border);
+  background: transparent;
+  color: var(--color-text);
+  cursor: pointer;
+}
+
+.tab-button.active {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #ffffff;
+}
+
+.tab-panel {
+  margin-top: 1rem;
+  display: none;
+}
+
+.tab-panel.is-visible {
+  display: block;
+}
+
 .projects-group {
   margin: 0.75rem 0 0;
 }
